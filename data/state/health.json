@@ -1,12 +1,12 @@
 {
   "checks": [
     {
-      "detail": "last complete filing day 2026-12-01, which is everything EDGAR has published",
+      "detail": "last complete filing day 2026-12-02, which is everything EDGAR has published",
       "name": "Pipeline is current",
       "status": "ok"
     },
     {
-      "detail": "10 runs recorded, 49,384 index rows read",
+      "detail": "10 runs recorded, 49,358 index rows read",
       "name": "Recent runs completed",
       "status": "ok"
     },
@@ -26,17 +26,17 @@
       "status": "ok"
     },
     {
-      "detail": "5124/5124 link to the accession they report",
+      "detail": "5129/5129 link to the accession they report",
       "name": "Every entry links to its own filing",
       "status": "ok"
     },
     {
-      "detail": "5124/5124 name a detection method the pipeline implements",
+      "detail": "5129/5129 name a detection method the pipeline implements",
       "name": "Every entry states how it was found",
       "status": "ok"
     },
     {
-      "detail": "591 entries from SEC item codes, 0 carrying the wrong code for their signal",
+      "detail": "592 entries from SEC item codes, 0 carrying the wrong code for their signal",
       "name": "Item codes match the signal they produced",
       "status": "ok"
     },
@@ -46,7 +46,7 @@
       "status": "ok"
     },
     {
-      "detail": "5124 unique entries across 5124 rows",
+      "detail": "5129 unique entries across 5129 rows",
       "name": "No duplicated entries",
       "status": "ok"
     },
@@ -71,7 +71,7 @@
       "status": "ok"
     },
     {
-      "detail": "showing the most recent 150 of 5124, as stated on the page; the full record is on the signals pages",
+      "detail": "showing the most recent 150 of 5129, as stated on the page; the full record is on the signals pages",
       "name": "Home page window",
       "status": "ok"
     },
@@ -81,17 +81,17 @@
       "status": "ok"
     },
     {
-      "detail": "5,213 companies, refreshed 1 day(s) ago",
+      "detail": "5,213 companies, refreshed 2 day(s) ago",
       "name": "Company size index",
       "status": "ok"
     },
     {
-      "detail": "2693 company archives, 19,915 historical events; 5046 mature eligible observations across rate rows",
+      "detail": "2695 company archives, 19,916 historical events; 5046 mature eligible observations across rate rows",
       "name": "Follow-on rates computed",
       "status": "ok"
     },
     {
-      "detail": "heaviest page companies.html is 99 KB over the wire (limit 250 KB), 2710 pages checked",
+      "detail": "heaviest page companies.html is 99 KB over the wire (limit 250 KB), 2712 pages checked",
       "name": "Page weight",
       "status": "ok"
     },
@@ -111,12 +111,12 @@
       "status": "ok"
     },
     {
-      "detail": "all 2710 pages built 2026-12-03 02:01 UTC, data through 2026-12-01, 5,124 events",
+      "detail": "all 2712 pages built 2026-12-03 12:01 UTC, data through 2026-12-02, 5,129 events",
       "name": "Pages agree",
       "status": "ok"
     }
   ],
-  "generated_at": "2026-12-03T02:01:40+00:00",
+  "generated_at": "2026-12-03T12:01:16+00:00",
   "summary": {
     "fail": 0,
     "ok": 23,
