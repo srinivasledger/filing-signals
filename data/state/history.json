@@ -1,59 +1,59 @@
 {
-  "as_of": "2026-12-02",
-  "built_on": "2026-12-03",
-  "companies": 2695,
+  "as_of": "2026-12-03",
+  "built_on": "2026-12-04",
+  "companies": 2700,
   "event_counts": {
-    "auditor_change": 4931,
-    "late_filing": 13706,
-    "restatement": 1279
+    "auditor_change": 4946,
+    "late_filing": 13723,
+    "restatement": 1282
   },
   "methodology_version": 2,
   "observation_start": "2004-08-23",
   "omitted_ciks": [],
   "omitted_companies": 0,
-  "requested_companies": 2695,
+  "requested_companies": 2700,
   "rows": [
     {
-      "eligible": 1437,
+      "eligible": 1438,
       "first": "auditor_change",
       "followed": 162,
-      "immature": 187,
+      "immature": 190,
       "label": "An auditor change was followed by a non-reliance filing",
       "rate": "11%",
       "second": "restatement",
-      "with_first": 1624
+      "with_first": 1628
     },
     {
-      "eligible": 1459,
+      "eligible": 1461,
       "first": "late_filing",
       "followed": 231,
-      "immature": 232,
+      "immature": 231,
       "label": "A late filing was followed by a non-reliance filing",
       "rate": "16%",
       "second": "restatement",
-      "with_first": 1691
+      "with_first": 1692
     },
     {
-      "eligible": 1459,
+      "eligible": 1461,
       "first": "late_filing",
-      "followed": 500,
-      "immature": 232,
+      "followed": 501,
+      "immature": 231,
       "label": "A late filing was followed by an auditor change",
       "rate": "34%",
       "second": "auditor_change",
-      "with_first": 1691
+      "with_first": 1692
     },
     {
-      "eligible": 691,
+      "eligible": 692,
       "first": "restatement",
-      "followed": 279,
+      "followed": 280,
       "immature": 80,
       "label": "A non-reliance filing was followed by an auditor change",
       "rate": "40%",
       "second": "auditor_change",
-      "with_first": 771
+      "with_first": 772
     }
   ],
-  "total_historical_events": 19916,
+  "total_historical_events": 19951,
   "window_days": 540
 }
