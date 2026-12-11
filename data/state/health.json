@@ -111,12 +111,12 @@
       "status": "ok"
     },
     {
-      "detail": "all 2720 pages built 2026-12-10 17:58 UTC, data through 2026-12-04, 5,147 events",
+      "detail": "all 2720 pages built 2026-12-11 02:57 UTC, data through 2026-12-04, 5,147 events",
       "name": "Pages agree",
       "status": "ok"
     }
   ],
-  "generated_at": "2026-12-10T17:58:43+00:00",
+  "generated_at": "2026-12-11T02:57:47+00:00",
   "summary": {
     "fail": 0,
     "ok": 23,
