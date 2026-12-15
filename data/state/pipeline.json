@@ -1,6 +1,6 @@
 {
   "earliest_processed": "2026-01-02",
-  "last_processed": "2026-12-04",
+  "last_processed": "2026-12-14",
   "no_filings": [
     "2026-01-01",
     "2026-01-19",
@@ -11,75 +11,10 @@
     "2026-09-07",
     "2026-10-12",
     "2026-11-11",
-    "2026-11-26",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
+    "2026-11-26"
   ],
   "pending_dates": [],
   "runs": [
-    {
-      "analysis": "deterministic-only",
-      "candidates": 273,
-      "date": "2026-09-14",
-      "events": 19,
-      "events_written": 19,
-      "finished_at": "2026-09-15T08:38:04+00:00",
-      "index_rows": 3981,
-      "operating": 246
-    },
-    {
-      "analysis": "deterministic-only",
-      "candidates": 340,
-      "date": "2026-09-15",
-      "events": 15,
-      "events_written": 15,
-      "finished_at": "2026-09-16T08:32:34+00:00",
-      "index_rows": 4307,
-      "operating": 325
-    },
-    {
-      "analysis": "deterministic-only",
-      "candidates": 293,
-      "date": "2026-09-16",
-      "events": 19,
-      "events_written": 19,
-      "finished_at": "2026-09-17T08:37:05+00:00",
-      "index_rows": 3617,
-      "operating": 255
-    },
-    {
-      "analysis": "deterministic-only",
-      "candidates": 240,
-      "date": "2026-09-17",
-      "events": 13,
-      "events_written": 13,
-      "finished_at": "2026-09-18T08:11:42+00:00",
-      "index_rows": 4149,
-      "operating": 211
-    },
-    {
-      "analysis": "deterministic-only",
-      "candidates": 178,
-      "date": "2026-09-18",
-      "events": 10,
-      "events_written": 10,
-      "finished_at": "2026-09-19T07:59:58+00:00",
-      "index_rows": 3819,
-      "operating": 163
-    },
-    {
-      "analysis": "deterministic-only",
-      "candidates": 191,
-      "date": "2026-09-21",
-      "events": 10,
-      "events_written": 10,
-      "finished_at": "2026-09-22T08:28:59+00:00",
-      "index_rows": 2867,
-      "operating": 167
-    },
     {
       "analysis": "deterministic-only",
       "candidates": 323,
@@ -640,6 +575,72 @@
       "finished_at": "2026-12-05T11:49:02+00:00",
       "index_rows": 3637,
       "operating": 215
+    },
+    {
+      "analysis": "deterministic-only",
+      "candidates": 231,
+      "date": "2026-12-07",
+      "events": 11,
+      "events_held_for_review": 0,
+      "events_written": 11,
+      "finished_at": "2026-12-15T22:56:58+00:00",
+      "index_rows": 4166,
+      "operating": 212
+    },
+    {
+      "analysis": "deterministic-only",
+      "candidates": 264,
+      "date": "2026-12-08",
+      "events": 11,
+      "events_held_for_review": 0,
+      "events_written": 11,
+      "finished_at": "2026-12-15T22:58:43+00:00",
+      "index_rows": 3754,
+      "operating": 249
+    },
+    {
+      "analysis": "deterministic-only",
+      "candidates": 260,
+      "date": "2026-12-09",
+      "events": 8,
+      "events_held_for_review": 0,
+      "events_written": 8,
+      "finished_at": "2026-12-15T23:00:25+00:00",
+      "index_rows": 3553,
+      "operating": 238
+    },
+    {
+      "analysis": "deterministic-only",
+      "candidates": 256,
+      "date": "2026-12-10",
+      "events": 9,
+      "events_held_for_review": 0,
+      "events_written": 9,
+      "finished_at": "2026-12-15T23:02:20+00:00",
+      "index_rows": 3413,
+      "operating": 238
+    },
+    {
+      "analysis": "deterministic-only",
+      "candidates": 244,
+      "date": "2026-12-11",
+      "events": 13,
+      "events_held_for_review": 0,
+      "events_written": 13,
+      "finished_at": "2026-12-15T23:04:12+00:00",
+      "index_rows": 4120,
+      "operating": 237
+    },
+    {
+      "analysis": "deterministic-only",
+      "candidates": 282,
+      "date": "2026-12-14",
+      "events": 18,
+      "events_held_for_review": 0,
+      "events_written": 18,
+      "finished_at": "2026-12-15T23:05:54+00:00",
+      "index_rows": 3812,
+      "operating": 263
     }
   ],
   "scan_days": {
@@ -1802,6 +1803,36 @@
       "candidates": 231,
       "index_rows": 3637,
       "operating": 215
+    },
+    "2026-12-07": {
+      "candidates": 231,
+      "index_rows": 4166,
+      "operating": 212
+    },
+    "2026-12-08": {
+      "candidates": 264,
+      "index_rows": 3754,
+      "operating": 249
+    },
+    "2026-12-09": {
+      "candidates": 260,
+      "index_rows": 3553,
+      "operating": 238
+    },
+    "2026-12-10": {
+      "candidates": 256,
+      "index_rows": 3413,
+      "operating": 238
+    },
+    "2026-12-11": {
+      "candidates": 244,
+      "index_rows": 4120,
+      "operating": 237
+    },
+    "2026-12-14": {
+      "candidates": 282,
+      "index_rows": 3812,
+      "operating": 263
     }
   }
 }
