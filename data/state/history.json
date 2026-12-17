@@ -1,59 +1,59 @@
 {
-  "as_of": "2026-12-15",
-  "built_on": "2026-12-16",
-  "companies": 2733,
+  "as_of": "2026-12-16",
+  "built_on": "2026-12-17",
+  "companies": 2736,
   "event_counts": {
-    "auditor_change": 4992,
-    "late_filing": 13797,
+    "auditor_change": 4998,
+    "late_filing": 13802,
     "restatement": 1294
   },
   "methodology_version": 2,
   "observation_start": "2004-08-23",
   "omitted_ciks": [],
   "omitted_companies": 0,
-  "requested_companies": 2733,
+  "requested_companies": 2736,
   "rows": [
     {
-      "eligible": 1456,
+      "eligible": 1459,
       "first": "auditor_change",
-      "followed": 165,
+      "followed": 166,
       "immature": 192,
       "label": "An auditor change was followed by a non-reliance filing",
       "rate": "11%",
       "second": "restatement",
-      "with_first": 1648
+      "with_first": 1651
     },
     {
-      "eligible": 1477,
+      "eligible": 1478,
       "first": "late_filing",
       "followed": 233,
-      "immature": 230,
+      "immature": 231,
       "label": "A late filing was followed by a non-reliance filing",
       "rate": "16%",
       "second": "restatement",
-      "with_first": 1707
+      "with_first": 1709
     },
     {
-      "eligible": 1477,
+      "eligible": 1478,
       "first": "late_filing",
-      "followed": 508,
-      "immature": 230,
+      "followed": 509,
+      "immature": 231,
       "label": "A late filing was followed by an auditor change",
       "rate": "34%",
       "second": "auditor_change",
-      "with_first": 1707
+      "with_first": 1709
     },
     {
-      "eligible": 698,
+      "eligible": 699,
       "first": "restatement",
       "followed": 282,
-      "immature": 80,
+      "immature": 79,
       "label": "A non-reliance filing was followed by an auditor change",
       "rate": "40%",
       "second": "auditor_change",
       "with_first": 778
     }
   ],
-  "total_historical_events": 20083,
+  "total_historical_events": 20094,
   "window_days": 540
 }

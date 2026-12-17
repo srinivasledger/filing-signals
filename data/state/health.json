@@ -1,12 +1,12 @@
 {
   "checks": [
     {
-      "detail": "last complete filing day 2026-12-15, which is everything EDGAR has published",
+      "detail": "last complete filing day 2026-12-16, which is everything EDGAR has published",
       "name": "Pipeline is current",
       "status": "ok"
     },
     {
-      "detail": "10 runs recorded, 41,200 index rows read",
+      "detail": "10 runs recorded, 40,024 index rows read",
       "name": "Recent runs completed",
       "status": "ok"
     },
@@ -26,52 +26,52 @@
       "status": "ok"
     },
     {
-      "detail": "5243/5243 link to the accession they report",
+      "detail": "5258/5258 link to the accession they report",
       "name": "Every entry links to its own filing",
       "status": "ok"
     },
     {
-      "detail": "5243/5243 name a detection method the pipeline implements",
+      "detail": "5258/5258 name a detection method the pipeline implements",
       "name": "Every entry states how it was found",
       "status": "ok"
     },
     {
-      "detail": "608 entries from SEC item codes, 0 carrying the wrong code for their signal",
+      "detail": "611 entries from SEC item codes, 0 carrying the wrong code for their signal",
       "name": "Item codes match the signal they produced",
       "status": "ok"
     },
     {
-      "detail": "1210/1210 compare the same form type against an earlier filing",
+      "detail": "1214/1214 compare the same form type against an earlier filing",
       "name": "Comparisons are like-for-like",
       "status": "ok"
     },
     {
-      "detail": "5243 unique entries across 5243 rows",
+      "detail": "5258 unique entries across 5258 rows",
       "name": "No duplicated entries",
       "status": "ok"
     },
     {
-      "detail": "0 of 3257 begin mid-sentence, 0 do not open at the substance",
+      "detail": "0 of 3265 begin mid-sentence, 0 do not open at the substance",
       "name": "Quotes open with the substance",
       "status": "ok"
     },
     {
-      "detail": "0 of 3257 end mid-sentence with no ellipsis to mark the cut",
+      "detail": "0 of 3265 end mid-sentence with no ellipsis to mark the cut",
       "name": "Quotes end where the filing does",
       "status": "ok"
     },
     {
-      "detail": "0 of 1083 going-concern and material-weakness entries match a known wording pattern that conflicts with their reported state",
+      "detail": "0 of 1088 going-concern and material-weakness entries match a known wording pattern that conflicts with their reported state",
       "name": "Known quote contradictions",
       "status": "ok"
     },
     {
-      "detail": "507 firm names across 101 firms; 16 spelled more than one way by filers",
+      "detail": "511 firm names across 101 firms; 17 spelled more than one way by filers",
       "name": "Auditor names are firm-shaped",
       "status": "ok"
     },
     {
-      "detail": "showing the most recent 150 of 5243, as stated on the page; the full record is on the signals pages",
+      "detail": "showing the most recent 150 of 5258, as stated on the page; the full record is on the signals pages",
       "name": "Home page window",
       "status": "ok"
     },
@@ -81,17 +81,17 @@
       "status": "ok"
     },
     {
-      "detail": "5,215 companies, refreshed 1 day(s) ago",
+      "detail": "5,215 companies, refreshed 2 day(s) ago",
       "name": "Company size index",
       "status": "ok"
     },
     {
-      "detail": "2733 company archives, 20,083 historical events; 5108 mature eligible observations across rate rows",
+      "detail": "2736 company archives, 20,094 historical events; 5114 mature eligible observations across rate rows",
       "name": "Follow-on rates computed",
       "status": "ok"
     },
     {
-      "detail": "heaviest page companies.html is 101 KB over the wire (limit 250 KB), 2750 pages checked",
+      "detail": "heaviest page companies.html is 101 KB over the wire (limit 250 KB), 2753 pages checked",
       "name": "Page weight",
       "status": "ok"
     },
@@ -101,22 +101,22 @@
       "status": "ok"
     },
     {
-      "detail": "985 pages with a period or form filter, 0 option(s) that filter to nothing",
+      "detail": "989 pages with a period or form filter, 0 option(s) that filter to nothing",
       "name": "Filter options match the page",
       "status": "ok"
     },
     {
-      "detail": "heaviest file events.json is 1055 KB over the wire (limit 4096 KB), 7 file(s) checked",
+      "detail": "heaviest file events.json is 1058 KB over the wire (limit 4096 KB), 7 file(s) checked",
       "name": "Data file weight",
       "status": "ok"
     },
     {
-      "detail": "all 2750 pages built 2026-12-16 19:31 UTC, data through 2026-12-15, 5,243 events",
+      "detail": "all 2753 pages built 2026-12-17 09:52 UTC, data through 2026-12-16, 5,258 events",
       "name": "Pages agree",
       "status": "ok"
     }
   ],
-  "generated_at": "2026-12-16T19:31:46+00:00",
+  "generated_at": "2026-12-17T09:52:28+00:00",
   "summary": {
     "fail": 0,
     "ok": 23,
