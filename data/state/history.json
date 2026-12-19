@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-12-17",
-  "built_on": "2026-12-18",
-  "companies": 2740,
+  "as_of": "2026-12-18",
+  "built_on": "2026-12-19",
+  "companies": 2741,
   "event_counts": {
-    "auditor_change": 5001,
+    "auditor_change": 5005,
     "late_filing": 13805,
-    "restatement": 1297
+    "restatement": 1298
   },
   "methodology_version": 2,
   "observation_start": "2004-08-23",
   "omitted_ciks": [],
   "omitted_companies": 0,
-  "requested_companies": 2740,
+  "requested_companies": 2741,
   "rows": [
     {
-      "eligible": 1461,
+      "eligible": 1462,
       "first": "auditor_change",
       "followed": 166,
       "immature": 191,
       "label": "An auditor change was followed by a non-reliance filing",
       "rate": "11%",
       "second": "restatement",
-      "with_first": 1652
+      "with_first": 1653
     },
     {
       "eligible": 1481,
@@ -54,6 +54,6 @@
       "with_first": 779
     }
   ],
-  "total_historical_events": 20103,
+  "total_historical_events": 20108,
   "window_days": 540
 }

@@ -1,12 +1,12 @@
 {
   "checks": [
     {
-      "detail": "last complete filing day 2026-12-17, which is everything EDGAR has published",
+      "detail": "last complete filing day 2026-12-18, which is everything EDGAR has published",
       "name": "Pipeline is current",
       "status": "ok"
     },
     {
-      "detail": "10 runs recorded, 40,038 index rows read",
+      "detail": "10 runs recorded, 41,011 index rows read",
       "name": "Recent runs completed",
       "status": "ok"
     },
@@ -26,17 +26,17 @@
       "status": "ok"
     },
     {
-      "detail": "5275/5275 link to the accession they report",
+      "detail": "5286/5286 link to the accession they report",
       "name": "Every entry links to its own filing",
       "status": "ok"
     },
     {
-      "detail": "5275/5275 name a detection method the pipeline implements",
+      "detail": "5286/5286 name a detection method the pipeline implements",
       "name": "Every entry states how it was found",
       "status": "ok"
     },
     {
-      "detail": "614 entries from SEC item codes, 0 carrying the wrong code for their signal",
+      "detail": "619 entries from SEC item codes, 0 carrying the wrong code for their signal",
       "name": "Item codes match the signal they produced",
       "status": "ok"
     },
@@ -46,7 +46,7 @@
       "status": "ok"
     },
     {
-      "detail": "5275 unique entries across 5275 rows",
+      "detail": "5286 unique entries across 5286 rows",
       "name": "No duplicated entries",
       "status": "ok"
     },
@@ -66,57 +66,57 @@
       "status": "ok"
     },
     {
-      "detail": "511 firm names across 101 firms; 17 spelled more than one way by filers",
+      "detail": "518 firm names across 102 firms; 17 spelled more than one way by filers",
       "name": "Auditor names are firm-shaped",
       "status": "ok"
     },
     {
-      "detail": "showing the most recent 150 of 5275, as stated on the page; the full record is on the signals pages",
+      "detail": "showing the most recent 150 of 5286, as stated on the page; the full record is on the signals pages",
       "name": "Home page window",
       "status": "ok"
     },
     {
-      "detail": "57 recent day(s) did not hit the periodic report cap",
+      "detail": "58 recent day(s) did not hit the periodic report cap",
       "name": "Days scanned in full",
       "status": "ok"
     },
     {
-      "detail": "5,215 companies, refreshed 3 day(s) ago",
+      "detail": "5,215 companies, refreshed 4 day(s) ago",
       "name": "Company size index",
       "status": "ok"
     },
     {
-      "detail": "2740 company archives, 20,103 historical events; 5123 mature eligible observations across rate rows",
+      "detail": "2741 company archives, 20,108 historical events; 5124 mature eligible observations across rate rows",
       "name": "Follow-on rates computed",
       "status": "ok"
     },
     {
-      "detail": "heaviest page companies.html is 101 KB over the wire (limit 250 KB), 2757 pages checked",
+      "detail": "heaviest page companies.html is 101 KB over the wire (limit 250 KB), 2758 pages checked",
       "name": "Page weight",
       "status": "ok"
     },
     {
-      "detail": "101 firms on the auditors page, one label each",
+      "detail": "102 firms on the auditors page, one label each",
       "name": "Firm labels are consistent",
       "status": "ok"
     },
     {
-      "detail": "994 pages with a period or form filter, 0 option(s) that filter to nothing",
+      "detail": "997 pages with a period or form filter, 0 option(s) that filter to nothing",
       "name": "Filter options match the page",
       "status": "ok"
     },
     {
-      "detail": "heaviest file events.json is 1061 KB over the wire (limit 4096 KB), 7 file(s) checked",
+      "detail": "heaviest file events.json is 1062 KB over the wire (limit 4096 KB), 7 file(s) checked",
       "name": "Data file weight",
       "status": "ok"
     },
     {
-      "detail": "all 2757 pages built 2026-12-18 15:51 UTC, data through 2026-12-17, 5,275 events",
+      "detail": "all 2758 pages built 2026-12-19 09:16 UTC, data through 2026-12-18, 5,286 events",
       "name": "Pages agree",
       "status": "ok"
     }
   ],
-  "generated_at": "2026-12-18T15:51:53+00:00",
+  "generated_at": "2026-12-19T09:16:33+00:00",
   "summary": {
     "fail": 0,
     "ok": 23,
