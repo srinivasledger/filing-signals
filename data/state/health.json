@@ -1,7 +1,7 @@
 {
   "checks": [
     {
-      "detail": "last complete filing day 2026-12-23, which is everything EDGAR has published (2026-12-24: the SEC published no index)",
+      "detail": "last complete filing day 2026-12-23, which is everything EDGAR has published (2026-12-24, 2026-12-25: the SEC published no index)",
       "name": "Pipeline is current",
       "status": "ok"
     },
@@ -81,7 +81,7 @@
       "status": "ok"
     },
     {
-      "detail": "5,215 companies, refreshed 3 day(s) ago",
+      "detail": "5,215 companies, refreshed 4 day(s) ago",
       "name": "Company size index",
       "status": "ok"
     },
@@ -111,12 +111,12 @@
       "status": "ok"
     },
     {
-      "detail": "all 2770 pages built 2026-12-25 16:42 UTC, data through 2026-12-23, 5,328 events",
+      "detail": "all 2770 pages built 2026-12-26 09:46 UTC, data through 2026-12-23, 5,328 events",
       "name": "Pages agree",
       "status": "ok"
     }
   ],
-  "generated_at": "2026-12-25T16:42:35+00:00",
+  "generated_at": "2026-12-26T09:46:04+00:00",
   "summary": {
     "fail": 0,
     "ok": 23,
