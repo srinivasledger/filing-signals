@@ -1,59 +1,59 @@
 {
-  "as_of": "2026-12-28",
-  "built_on": "2026-12-29",
-  "companies": 2757,
+  "as_of": "2026-12-30",
+  "built_on": "2026-12-31",
+  "companies": 2763,
   "event_counts": {
-    "auditor_change": 5022,
-    "late_filing": 13855,
-    "restatement": 1303
+    "auditor_change": 5046,
+    "late_filing": 13937,
+    "restatement": 1313
   },
   "methodology_version": 2,
   "observation_start": "2004-08-23",
   "omitted_ciks": [],
   "omitted_companies": 0,
-  "requested_companies": 2757,
+  "requested_companies": 2763,
   "rows": [
     {
-      "eligible": 1475,
+      "eligible": 1481,
       "first": "auditor_change",
-      "followed": 167,
-      "immature": 187,
+      "followed": 169,
+      "immature": 186,
       "label": "An auditor change was followed by a non-reliance filing",
       "rate": "11%",
       "second": "restatement",
-      "with_first": 1662
+      "with_first": 1667
     },
     {
-      "eligible": 1490,
+      "eligible": 1495,
       "first": "late_filing",
-      "followed": 234,
-      "immature": 227,
+      "followed": 235,
+      "immature": 230,
       "label": "A late filing was followed by a non-reliance filing",
       "rate": "16%",
       "second": "restatement",
-      "with_first": 1717
+      "with_first": 1725
     },
     {
-      "eligible": 1490,
+      "eligible": 1495,
       "first": "late_filing",
-      "followed": 511,
-      "immature": 227,
+      "followed": 513,
+      "immature": 230,
       "label": "A late filing was followed by an auditor change",
       "rate": "34%",
       "second": "auditor_change",
-      "with_first": 1717
+      "with_first": 1725
     },
     {
-      "eligible": 702,
+      "eligible": 705,
       "first": "restatement",
-      "followed": 283,
+      "followed": 284,
       "immature": 80,
       "label": "A non-reliance filing was followed by an auditor change",
       "rate": "40%",
       "second": "auditor_change",
-      "with_first": 782
+      "with_first": 785
     }
   ],
-  "total_historical_events": 20180,
+  "total_historical_events": 20296,
   "window_days": 540
 }
